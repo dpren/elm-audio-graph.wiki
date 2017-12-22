@@ -1,4 +1,3 @@
-# State of Web Audio support in Elm
 
 Elm takes a "slow and steady wins the race" approach to expanding support for the [web platform](https://platform.html5.org/). Make sure you've read [this section of Elm's Roadmap FAQ](https://github.com/elm-lang/projects/blob/master/roadmap.md#where-is-the-localstorage-package) to understand this. Web Audio standards are still in progress, so it will be a while before we can properly support it.
 
