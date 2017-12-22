@@ -15,7 +15,7 @@ For this reason, current solutions involve ports - thereby disqualifying them as
     * requires WebAssembly, JavaScript is too slow
 
 * #### Wrap AudioNode API
-    #### [elm-audio-graph](https://github.com/dpren/elm-audio-graph) 
+    #### [dpren/elm-audio-graph](https://github.com/dpren/elm-audio-graph) 
     * high level
     * familiarity
 
